@@ -1,0 +1,52 @@
+{
+ "name": "BLACK CHIÈF RESTO",
+ "short_name": "BCR",
+ "description": "Gestion du restaurant BLACK CHIÈF RESTO, avec ou sans Internet.",
+ "lang": "fr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#000000",
+ "theme_color": "#000000",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Caisse",
+   "short_name": "Caisse",
+   "url": "./?role=cashier"
+  },
+  {
+   "name": "Cuisine",
+   "short_name": "Cuisine",
+   "url": "./?role=kitchen"
+  },
+  {
+   "name": "Livreur",
+   "short_name": "Livreur",
+   "url": "./?role=livreur"
+  },
+  {
+   "name": "Gérant",
+   "short_name": "Gérant",
+   "url": "./?role=manager"
+  }
+ ]
+}
